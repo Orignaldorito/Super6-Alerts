@@ -9,7 +9,7 @@ Full visible page text (for manual inspection):
 	
 	
 Login / Register
-Play
+Live Scoring
 Leaderboard
 Results
 Head to Head
@@ -17,21 +17,8 @@ Leagues
 Prizes
 Feedback
 More
-i
-WE GUARANTEE A MILLIONAIRE ON SUNDAY!
-That's right, the million-pound jackpot MUST GO on Sunday. And the best part? The round top scorer takes THE LOT! Simply enter your predictions by 12pm Sunday for your chance to become a millionaire!
-See T&C’s
-Round 19 - Deadline In
-0
-8
-H
-4
-8
-M
-1
-4
-S
-Play For Free
+Round 19 - In Play
+View Current Round
 Head to Head Challenge
 CANYOUBEAT JAMIE?
 BEAT JAMIE'S POINTS FOR THE CHANCE TO WIN
